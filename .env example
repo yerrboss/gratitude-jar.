@@ -1,0 +1,10 @@
+# The port the server will run on (Default: 5000)
+PORT=5000
+
+# Your MongoDB Connection String
+# For Local: mongodb://127.0.0.1:27017/gratitude-jar
+# For Cloud: mongodb+srv://<username>:<password>@cluster.mongodb.net/dbname
+MONGO_URI=your_mongodb_connection_string_here
+
+# Secret key for signing JWT tokens (Choose a long random string)
+JWT_SECRET=your_super_secret_key_here
